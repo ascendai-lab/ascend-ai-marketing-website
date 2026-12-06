@@ -29,7 +29,7 @@ HVAC local SEO audit: What's holding you back and what to fix first.
 HVAC service area pages: Pages that show Google where you work.
 HVAC citation building: Your name, address and phone, listed the same way across the web.
 HVAC SEO content writing: Helpful pages that answer what homeowners ask.
-Google Business Profile setup and review requests come with our monthly plan. Ongoing local SEO is its own service, with a monthly report in plain words.
+Google Business Profile setup and review requests come with our monthly plan. Ongoing local SEO is its own service, with reports in plain words.
 HVAC local SEO that works wherever your trucks go.
 In one city or a whole region, local SEO comes down to three things:
 What you do. Clear pages for AC repair, furnace repair, heat pumps and installs.

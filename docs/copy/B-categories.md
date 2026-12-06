@@ -228,7 +228,7 @@ We make your shop easier to find. Then we keep it fresh, so homeowners keep find
 - [HVAC citation building](/services/hvac-citation-building): Your name, address and phone, listed the same way across the web.
 - [HVAC SEO content writing](/services/hvac-seo-content-writing): Helpful pages that answer what homeowners ask.
 
-Google Business Profile setup and review requests come with our monthly plan. Ongoing local SEO is its own service, with a monthly report in plain words.
+Google Business Profile setup and review requests come with our monthly plan. Ongoing local SEO is its own service, with reports in plain words.
 
 ### 6. Any city or state
 
