@@ -10,8 +10,8 @@ People also ask ChatGPT who to call. If your facts online are thin or don't matc
 Maybe you paid for SEO before. You got a report full of charts, not more calls. That stings when you know you're the better shop.
 A good shop should not lose a job because it's hard to find.
 We do the work Google looks for, and we explain it in plain words.
-We've watched good contractors lose jobs to slow callbacks. We've watched them lose their own websites to agencies. That's why Ascend AI exists.
-Our founder, Mark Johnson, has built websites for more than 20 years. He has built hundreds of them. We started Ascend AI in 2019. You reach a real team, not a ticket system.
+We've watched good contractors lose jobs to slow callbacks. We've watched them lose their own websites to agencies. That's why Ascend AI Marketing exists.
+Our founder, Mark Johnson, has built websites for more than 20 years. He has built hundreds of them. We started Ascend AI Marketing in 2019. You reach a real team, not a ticket system.
 We make your shop easier to find. Then we keep it fresh, so homeowners keep finding you.
 No one can promise the top spot on Google or a mention in ChatGPT. We won't either.
 Etheric Networks (past client): local SEO and a custom website. 45 qualified leads in 60 days. "Within just two months, we saw incredible results." Camille, Etheric Networks
@@ -29,16 +29,20 @@ HVAC local SEO audit: What's holding you back and what to fix first.
 HVAC service area pages: Pages that show Google where you work.
 HVAC citation building: Your name, address and phone, listed the same way across the web.
 HVAC SEO content writing: Helpful pages that answer what homeowners ask.
-Google Business Profile setup and review requests come with our monthly plan. Ongoing local SEO is its own service, with a weekly report in plain words.
+Google Business Profile setup and review requests come with our monthly plan. Ongoing local SEO is its own service, with reports in plain words.
 HVAC local SEO that works wherever your trucks go.
 In one city or a whole region, local SEO comes down to three things:
 What you do. Clear pages for AC repair, furnace repair, heat pumps and installs.
 Where you do it. Pages for the cities and counties you cover.
 Whether people trust you. Reviews, photos and facts that match across the web.
 We can work with HVAC shops anywhere in the U.S., in big metros and small towns. The plan fits your market and your busy season.
-A clear starting price, not a mystery bill.
-Ongoing local SEO: pricing starts at $597 a month. We'll walk you through the packages on a 15-minute call.
-Get it on its own, or add it to your plan. You don't need our website to start.
+Three clear plans, not a mystery bill.
+Pick the plan that fits your market. Every plan includes monthly rank checks and AI search checks.
+Starter, $597 a month. For one location in a smaller market. We build your 15 core pages by month 4.
+Growth, $997 a month. For most shops in mid-size markets. We build your full 30 core pages by month 5.
+Pro, $1,797 a month. For big metros or wide service areas. Each extra location adds $497 a month.
+Every plan has a 6-month minimum. You pay for call tracking. If you already have it, we use yours.
+Get it on its own, or add it to your plan. You don't need our website to start. Not sure which plan fits? We'll help you pick on a 15-minute call.
 Your website and lead system come in one simple monthly plan. See pricing (/hvac-lead-system).
 What it feels like when homeowners can find you.
 A homeowner searches for furnace repair in a city you serve. Your profile is complete. Your reviews are fresh. They tap to call.
@@ -52,7 +56,8 @@ Does local SEO work for shops that serve more than one city? Yes. We plan it aro
 What is AI search optimization? It helps tools like ChatGPT find the right facts about your shop. We can't promise a mention.
 Who owns my Google profile? You own your Google profile, website, domain, ad accounts and contact list. You can log in to your lead dashboard any time.
 Is local SEO part of the monthly plan? Google profile setup and review requests are. Ongoing local SEO costs extra.
-How much does local SEO cost? Pricing starts at $597 a month.
+How much does local SEO cost? Plans are $597, $997 or $1,797 a month.
+Is there a contract? Yes. Every plan has a 6-month minimum.
 Find out what missed calls cost your shop.
 It takes 60 seconds. You'll get a dollar range, a call handling score and 3 fixes you can use today.
 Take the 60-second quiz
