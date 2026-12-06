@@ -160,7 +160,7 @@ It takes 60 seconds. You'll get a dollar range, a call handling score and 3 fixe
 ## HVAC Local SEO (/hvac-local-seo)
 
 **SEO title:** HVAC Local SEO for HVAC Contractors | Ascend AI Marketing
-**SEO description:** Local SEO for HVAC contractors in any city or state. Google profile, reviews, service area pages and AI search. Pricing starts at $597 a month.
+**SEO description:** Local SEO for HVAC contractors in any city or state. Google profile, reviews, service area pages and AI search. Plans start at $597 a month.
 
 ### 1. Hero
 
@@ -228,7 +228,7 @@ We make your shop easier to find. Then we keep it fresh, so homeowners keep find
 - [HVAC citation building](/services/hvac-citation-building): Your name, address and phone, listed the same way across the web.
 - [HVAC SEO content writing](/services/hvac-seo-content-writing): Helpful pages that answer what homeowners ask.
 
-Google Business Profile setup and review requests come with our monthly plan. Ongoing local SEO is its own service, with a weekly report in plain words.
+Google Business Profile setup and review requests come with our monthly plan. Ongoing local SEO is its own service, with a monthly report in plain words.
 
 ### 6. Any city or state
 
@@ -244,11 +244,17 @@ We can work with HVAC shops anywhere in the U.S., in big metros and small towns.
 
 ### 7. Pricing
 
-**Heading:** A clear starting price, not a mystery bill.
+**Heading:** Three clear plans, not a mystery bill.
 
-Ongoing local SEO: pricing starts at $597 a month. We'll walk you through the packages on a 15-minute call.
+Pick the plan that fits your market. Every plan includes monthly rank checks and AI search checks.
 
-Get it on its own, or add it to your plan. You don't need our website to start.
+- **Starter, $597 a month.** For one location in a smaller market. We build your 15 core pages by month 4.
+- **Growth, $997 a month.** For most shops in mid-size markets. We build your full 30 core pages by month 5.
+- **Pro, $1,797 a month.** For big metros or wide service areas. Each extra location adds $497 a month.
+
+Every plan has a 6-month minimum. You pay for call tracking. If you already have it, we use yours.
+
+Get it on its own, or add it to your plan. You don't need our website to start. Not sure which plan fits? We'll help you pick on a 15-minute call.
 
 Your website and lead system come in one simple monthly plan. See pricing (/hvac-lead-system).
 
@@ -282,7 +288,9 @@ If homeowners can't find you, they find someone else. That shop gets the job, th
 
 **Is local SEO part of the monthly plan?** Google profile setup and review requests are. Ongoing local SEO costs extra.
 
-**How much does local SEO cost?** Pricing starts at $597 a month.
+**How much does local SEO cost?** Plans are $597, $997 or $1,797 a month.
+
+**Is there a contract?** Yes. Every plan has a 6-month minimum.
 
 ### 11. Final call to action
 

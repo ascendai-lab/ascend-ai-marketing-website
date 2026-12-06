@@ -1818,7 +1818,7 @@
     "kind": "category",
     "seo": {
       "title": "HVAC Local SEO for HVAC Contractors | Ascend AI Marketing",
-      "description": "Local SEO for HVAC contractors in any city or state. Google profile, reviews, service area pages and AI search. Pricing starts at $597 a month."
+      "description": "Local SEO for HVAC contractors in any city or state. Google profile, reviews, service area pages and AI search. Plans start at $597 a month."
     },
     "hero": {
       "subhead": "When it's 95 degrees out, homeowners search Google or ask ChatGPT who to call. Local SEO helps your shop show up in the cities you serve.",
@@ -1960,7 +1960,7 @@
           },
           {
             "type": "p",
-            "text": "Google Business Profile setup and review requests come with our monthly plan. Ongoing local SEO is its own service, with a weekly report in plain words."
+            "text": "Google Business Profile setup and review requests come with our monthly plan. Ongoing local SEO is its own service, with a monthly report in plain words."
           }
         ]
       },
@@ -1997,15 +1997,36 @@
       },
       {
         "label": "Pricing",
-        "heading": "A clear starting price, not a mystery bill.",
+        "heading": "Three clear plans, not a mystery bill.",
         "blocks": [
           {
             "type": "p",
-            "text": "Ongoing local SEO: pricing starts at $597 a month. We'll walk you through the packages on a 15-minute call."
+            "text": "Pick the plan that fits your market. Every plan includes monthly rank checks and AI search checks."
+          },
+          {
+            "type": "ul",
+            "items": [
+              {
+                "lead": "Starter, $597 a month.",
+                "text": "For one location in a smaller market. We build your 15 core pages by month 4."
+              },
+              {
+                "lead": "Growth, $997 a month.",
+                "text": "For most shops in mid-size markets. We build your full 30 core pages by month 5."
+              },
+              {
+                "lead": "Pro, $1,797 a month.",
+                "text": "For big metros or wide service areas. Each extra location adds $497 a month."
+              }
+            ]
           },
           {
             "type": "p",
-            "text": "Get it on its own, or add it to your plan. You don't need our website to start."
+            "text": "Every plan has a 6-month minimum. You pay for call tracking. If you already have it, we use yours."
+          },
+          {
+            "type": "p",
+            "text": "Get it on its own, or add it to your plan. You don't need our website to start. Not sure which plan fits? We'll help you pick on a 15-minute call."
           },
           {
             "type": "p",
@@ -2074,7 +2095,11 @@
               },
               {
                 "q": "How much does local SEO cost?",
-                "a": "Pricing starts at $597 a month."
+                "a": "Plans are $597, $997 or $1,797 a month."
+              },
+              {
+                "q": "Is there a contract?",
+                "a": "Yes. Every plan has a 6-month minimum."
               }
             ]
           }
