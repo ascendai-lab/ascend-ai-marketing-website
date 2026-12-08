@@ -94,8 +94,10 @@ const fields = [
   import { QUESTIONS, RESULT_KEY, type QuizResult } from '@/content/quiz'
 
   type Layer = { push: (event: Record<string, unknown>) => void }
+  // window.ascendTrack (BaseLayout) sends it to the dataLayer, GA4 and the Meta Pixel.
   const track = (event: string, data: Record<string, unknown> = {}) => {
-    const w = window as unknown as { dataLayer?: Layer }
+    const w = window as unknown as { dataLayer?: Layer; ascendTrack?: (name: string, params?: Record<string, unknown>) => void }
+    if (w.ascendTrack) { w.ascendTrack(event, data); return }
     w.dataLayer = w.dataLayer ?? ([] as unknown as Layer)
     w.dataLayer.push({ event, ...data })
   }

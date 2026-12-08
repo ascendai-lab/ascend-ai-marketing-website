@@ -159,9 +159,14 @@ const types: Record<FieldName, { type: 'text' | 'url' | 'email' | 'tel'; auto: s
         submit.focus()
         return
       }
-      const w = window as unknown as { dataLayer?: Layer }
-      w.dataLayer = w.dataLayer ?? ([] as unknown as Layer)
-      w.dataLayer.push({ event: form.dataset.event })
+      // window.ascendTrack (BaseLayout) sends it to the dataLayer, GA4 and the Meta Pixel.
+      const w = window as unknown as { dataLayer?: Layer; ascendTrack?: (name: string) => void }
+      const eventName = form.dataset.event ?? ''
+      if (eventName && w.ascendTrack) w.ascendTrack(eventName)
+      else {
+        w.dataLayer = w.dataLayer ?? ([] as unknown as Layer)
+        w.dataLayer.push({ event: eventName })
+      }
       if (form.dataset.redirect) { window.location.assign(form.dataset.redirect); return }
       form.querySelectorAll<HTMLElement>(':scope > :not(.lead-form__done)').forEach((el) => { el.hidden = true })
       const done = form.querySelector<HTMLElement>('.lead-form__done')!

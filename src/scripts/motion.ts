@@ -35,7 +35,8 @@ if (root.classList.contains('motion')) {
     const start = performance.now()
     const duration = 1400
     const tick = (now: number) => {
-      const t = Math.min((now - start) / duration, 1)
+      // A frame's timestamp can come before `start`, which made the count dip below zero for a moment.
+      const t = Math.min(Math.max((now - start) / duration, 0), 1)
       const eased = 1 - Math.pow(1 - t, 3)
       el.textContent = `${prefix}${Math.round(target * eased).toLocaleString('en-US')}${suffix}`
       if (t < 1) requestAnimationFrame(tick)

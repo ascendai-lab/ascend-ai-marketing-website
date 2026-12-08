@@ -6,6 +6,7 @@ import type { Layout } from '@cms/lib/types'
 import { urlFor } from '@cms/lib/image'
 import { applyTitleTemplate } from '@/lib/format'
 import { toOpeningHoursSpec } from '@/lib/hours'
+import { brand } from '@/content/home'
 import Header from '@components/layout/Header.astro'
 import Footer from '@components/layout/Footer.astro'
 import Icons from '@components/ui/Icons.astro'
@@ -63,8 +64,12 @@ const businessJsonLd = settings
       '@context': 'https://schema.org',
       '@type': stegaClean(settings.businessType) || 'LocalBusiness',
       name: siteName,
+      legalName: brand.legalName,
       url: site.href,
       description: stegaClean(defaults?.metaDescription) || undefined,
+      foundingDate: brand.foundingDate,
+      founder: { '@type': 'Person', name: brand.founder, url: new URL('/about', site).href },
+      areaServed: { '@type': 'Country', name: 'United States' },
       telephone: stegaClean(settings.phone) || undefined,
       email: stegaClean(settings.email) || undefined,
       priceRange: stegaClean(settings.priceRange) || undefined,
@@ -89,7 +94,10 @@ const businessJsonLd = settings
       '@context': 'https://schema.org',
       '@type': 'ProfessionalService',
       name: siteName,
+      legalName: brand.legalName,
       url: site.href,
+      foundingDate: brand.foundingDate,
+      founder: { '@type': 'Person', name: brand.founder, url: new URL('/about', site).href },
       description: pageDescription || undefined,
       logo: new URL('/brand/logo.svg', site).href,
       image: shareImageUrl,
@@ -132,6 +140,26 @@ const speculationRules = {
         document.addEventListener('DOMContentLoaded', function () {
           setTimeout(function () { if (!window.__motionReady) document.documentElement.classList.remove('motion') }, 3000)
         })
+      }
+    </script>
+    <script is:inline>
+      // One call for every conversion: the dataLayer (for a tag manager), GA4 and the Meta Pixel.
+      // GA4 and the Pixel load only after the visitor accepts cookies. Until then events wait in
+      // __ascendPending, and CookieConsent sends them once the tags load (never, if declined).
+      window.ascendSend = function (name, params) {
+        if (typeof window.gtag === 'function') window.gtag('event', name, params)
+        if (typeof window.fbq === 'function') {
+          var meta = { quiz_complete: 'Lead', teardown_request: 'Lead', call_request: 'Lead', call_booked: 'Schedule' }[name]
+          if (meta) window.fbq('track', meta, { content_name: name })
+          else window.fbq('trackCustom', name, params)
+        }
+      }
+      window.ascendTrack = function (name, params) {
+        params = params || {}
+        window.dataLayer = window.dataLayer || []
+        window.dataLayer.push(Object.assign({ event: name }, params))
+        if (typeof window.gtag === 'function' || typeof window.fbq === 'function') window.ascendSend(name, params)
+        else (window.__ascendPending = window.__ascendPending || []).push([name, params])
       }
     </script>
     <title>{pageTitle}</title>

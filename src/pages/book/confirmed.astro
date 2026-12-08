@@ -30,8 +30,8 @@ const layout = await loadQuery(Astro.locals.draftMode, layoutQuery).catch(() => 
   </section>
   <script is:inline>
     // A finished booking is a conversion: tell the tag manager once per visit.
-    window.dataLayer = window.dataLayer || []
-    window.dataLayer.push({ event: 'call_booked' })
+    if (typeof window.ascendTrack === 'function') window.ascendTrack('call_booked')
+    else { window.dataLayer = window.dataLayer || []; window.dataLayer.push({ event: 'call_booked' }) }
   </script>
 </BaseLayout>
 
