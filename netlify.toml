@@ -34,6 +34,18 @@
   to = "/privacy"
   status = 301
 
+# Old WordPress pages Google still lists (found Dec 6, 2026). Add more here once Search Console
+# shows the full list of old URLs.
+[[redirects]]
+  from = "/branding-and-design/*"
+  to = "/hvac-website-design"
+  status = 301
+
+[[redirects]]
+  from = "/branding-and-design"
+  to = "/hvac-website-design"
+  status = 301
+
 # The self-hosted font never changes under the same name: cache it for a year.
 [[headers]]
   for = "/fonts/*"

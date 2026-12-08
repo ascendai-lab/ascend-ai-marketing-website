@@ -8,6 +8,10 @@ import type { IconName } from '@components/ui/Icon.astro'
 export const brand = {
   name: 'Ascend AI Marketing',
   tagline: 'Serving HVAC shops nationwide.',
+  /** Facts for the site-wide business schema, so Google and AI tools can tell us apart from same-name companies. */
+  legalName: 'Ascend AI Marketing LLC',
+  foundingDate: '2019',
+  founder: 'Mark Johnson',
 }
 
 export const links = {

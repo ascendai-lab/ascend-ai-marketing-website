@@ -54,6 +54,10 @@ const { gtmId = '', gaId = '', metaPixelId = '' } = Astro.props
         document,'script','https://connect.facebook.net/en_US/fbevents.js');
         window.fbq('init', metaPixelId); window.fbq('track', 'PageView')
       }
+      // Conversions that happened before the tags loaded (see ascendTrack in BaseLayout).
+      var pending = window.__ascendPending || []
+      window.__ascendPending = []
+      if (typeof window.ascendSend === 'function') pending.forEach(function (e) { window.ascendSend(e[0], e[1]) })
     }
     function show() { banner.hidden = false }
     function hide() { banner.hidden = true }
